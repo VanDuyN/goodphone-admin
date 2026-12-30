@@ -61,7 +61,7 @@ It ends up in the files sent to the browser, so never put a secret in a `VITE_` 
 - **Orders**: search, filter, CSV; move an order forward, cancel with a reason, correct the delivery
   details, accept or refuse a return and refund it.
 - **Customers**: search, details with orders, block and unblock.
-- **Discount codes**: add, edit, switch off, delete.
+- **Discount codes**: add, change the limits, switch on and off. The backend does not delete codes.
 - **Reviews**: reply, delete.
 
 ## Putting it on a server
