@@ -2,7 +2,7 @@
 
 <!-- impeccable:product-schema 1 -->
 
-Nobody could be interviewed when this file was written. What is marked *(assumed)* comes from the brief and from the code of the app and the API, and waits for the owner's confirmation.
+Nobody could be interviewed when this file was written. What is marked _(assumed)_ comes from the brief and from the code of the app and the API, and waits for the owner's confirmation.
 
 ## Platform
 
@@ -14,7 +14,7 @@ Pinned by the owner: React, Vite, TypeScript, Tailwind, shadcn/ui, TanStack Quer
 
 ## Users
 
-The owner and staff of one phone shop, signed in with an `admin` account. They work at a desk or at the counter during opening hours, with a queue of orders to move along and a catalogue to keep right *(assumed)*. A phone in the hand is the second case: the Android app has admin screens of its own.
+The owner and staff of one phone shop, signed in with an `admin` account. They work at a desk or at the counter during opening hours, with a queue of orders to move along and a catalogue to keep right _(assumed)_. A phone in the hand is the second case: the Android app has admin screens of its own.
 
 ## Product Purpose
 

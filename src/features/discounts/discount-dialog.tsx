@@ -78,18 +78,20 @@ export function DiscountDialog({ discount, onClose }: Props) {
     unit?: string,
     hint?: string,
   ) => (
-    <Field
-      label={label}
-      {...(hint && { hint })}
-      optional={name !== 'value'}
-      error={fieldText(errors[name])}
-    >
-      <Controller
-        control={control}
-        name={name}
-        render={({ field }) => <NumberInput {...field} {...(unit && { unit })} />}
-      />
-    </Field>
+    <Controller
+      control={control}
+      name={name}
+      render={({ field }) => (
+        <Field
+          label={label}
+          {...(hint && { hint })}
+          optional={name !== 'value'}
+          error={fieldText(errors[name])}
+        >
+          <NumberInput {...field} {...(unit && { unit })} />
+        </Field>
+      )}
+    />
   );
 
   return (

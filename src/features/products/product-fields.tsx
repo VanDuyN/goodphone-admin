@@ -18,17 +18,19 @@ export function ProductFields({ form }: { form: UseFormReturn<ProductValues> }) 
   const { register, control, formState } = form;
   const { errors } = formState;
   const number = (name: 'price' | 'originalPrice' | 'stock', unit?: string) => (
-    <Field
-      label={t(`products.${name}`)}
-      optional={name === 'originalPrice'}
-      error={fieldText(errors[name])}
-    >
-      <Controller
-        control={control}
-        name={name}
-        render={({ field }) => <NumberInput {...field} {...(unit && { unit })} />}
-      />
-    </Field>
+    <Controller
+      control={control}
+      name={name}
+      render={({ field }) => (
+        <Field
+          label={t(`products.${name}`)}
+          optional={name === 'originalPrice'}
+          error={fieldText(errors[name])}
+        >
+          <NumberInput {...field} {...(unit && { unit })} />
+        </Field>
+      )}
+    />
   );
 
   return (
